@@ -45,6 +45,7 @@ My goal is to continue building deeper hands-on technical skills that complement
 - Vulnerability Management
 - Data Security
 - Forensics
+- AI / Automation
 
 ## Certifications
 
