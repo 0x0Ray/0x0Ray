@@ -1,4 +1,4 @@
-# Hello, I'm Rayn0r 👋
+# Hello, I'm Ray 👋
 
 I’m a cybersecurity professional with experience across **SOC governance and oversight, incident response, data security, vulnerability management, privileged access, security monitoring, risk management, and penetration testing**.
 
@@ -10,11 +10,12 @@ My goal is to continue building deeper hands-on technical skills that complement
 
 | Skill | Associated Project |
 |---|---|
-| Threat Hunting & Investigation | [Threat Hunts](<a href="[https://github.com/3thr/Detection-Lab/blob/main/README.md]) |
+| SIEM and Log Analysis | <a href="https://github.com/3thr/Detection-Lab/blob/main)">Detection Lab</a> |
+| Threat Hunting & Investigation | <a href="[https://github.com/3thr/Detection-Lab/blob/main/README.md>Detection Lab</a> |
 | KQL & SPL Detection Development | [Detection Queries](./detection-queries/) |
 | Security Incident Investigation | [Investigations](./investigations/) |
 | MITRE ATT&CK Mapping | [Threat Hunts](./hunts/) |
-| SIEM & Log Analysis | [Detection Queries](./detection-queries/) |
+
 
 ## Tools
 
@@ -59,6 +60,7 @@ My goal is to continue building deeper hands-on technical skills that complement
 
 ## Projects
 
+- <a href="https://github.com/3thr/Detection-Lab/blob/main)">Detection Lab</a>
 - [Detection Queries](./detection-queries/)
 - [Threat Hunts](./hunts/)
 - [Investigations](./investigations/)
