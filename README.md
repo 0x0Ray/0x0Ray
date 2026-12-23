@@ -10,7 +10,7 @@ My goal is to continue building deeper hands-on technical skills that complement
 
 | Skill | Associated Project |
 |---|---|
-| Threat Hunting & Investigation | [Threat Hunts](./hunts/) |
+| Threat Hunting & Investigation | [Threat Hunts](<a href="[https://github.com/3thr/Detection-Lab/blob/main/README.md]) |
 | KQL & SPL Detection Development | [Detection Queries](./detection-queries/) |
 | Security Incident Investigation | [Investigations](./investigations/) |
 | MITRE ATT&CK Mapping | [Threat Hunts](./hunts/) |
