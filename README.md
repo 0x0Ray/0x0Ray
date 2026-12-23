@@ -21,16 +21,22 @@ My goal is to continue building deeper hands-on technical skills that complement
 ### SIEM
 <div>
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
 
 ### Endpoint
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_XDR-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
+    <img src="https://img.shields.io/badge/-CarbonBlack-1F8ACB?&style=for-the-badge&logo=CarbonBlack&logoColor=white" />
 </div>
 
 ### Network Security
 <div>
     <img src="https://img.shields.io/badge/-FortiGate-EE3124?&style=for-the-badge&logo=fortinet&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
 </div>
 
 ### Other Security Areas
@@ -38,6 +44,7 @@ My goal is to continue building deeper hands-on technical skills that complement
 - Penetration Testing
 - Vulnerability Management
 - Data Security
+- Forensics
 
 ## Certifications
 
