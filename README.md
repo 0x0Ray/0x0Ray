@@ -11,7 +11,7 @@ My goal is to continue building deeper hands-on technical skills that complement
 | Skill | Associated Project |
 |---|---|
 | SIEM and Log Analysis | <a href="https://github.com/3thr/Detection-Lab/blob/main)">Detection Lab</a> |
-| Threat Hunting & Investigation | <a href="[https://github.com/3thr/Detection-Lab/blob/main/README.md>Detection Lab</a> |
+| Threat Hunting & Investigation | |
 | KQL & SPL Detection Development | [Detection Queries](./detection-queries/) |
 | Security Incident Investigation | [Investigations](./investigations/) |
 | MITRE ATT&CK Mapping | [Threat Hunts](./hunts/) |
