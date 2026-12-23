@@ -42,9 +42,7 @@ My goal is to continue building deeper hands-on technical skills that complement
 ## Certifications
 
 <div>
-    <img src="https://img.shields.io/badge/-CISSP-006699?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-CISM-005F86?&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/-GIAC_GSOM-000000?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-GIAC_GEVA-000000?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-CCDL2-000080?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-CREST-CC0000?&style=for-the-badge&logoColor=white" />
