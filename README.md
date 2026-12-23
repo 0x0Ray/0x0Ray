@@ -1,6 +1,6 @@
 # Hello, I'm Ray 👋
 
-I’m a cybersecurity professional with experience across **SOC governance and oversight, incident response, data security, vulnerability management, privileged access, security monitoring, risk management, and penetration testing**.
+I’m a cybersecurity professional with experience across **SOC governance and operations, incident management, endpoint/network/data/identity vulnerability management, risk management, automation and penetration testing**.
 
 ## Goal
 
