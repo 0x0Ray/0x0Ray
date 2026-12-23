@@ -1,60 +1,59 @@
-# Threat Hunting & Detection Portfolio
+# Hello, I'm Rayn0r 👋
 
-A personal collection of threat hunts, detection queries, and MITRE ATT&CK–mapped investigations developed as part of my continued hands-on learning and participation in the **MyDFIR SOC Community**.
+I’m a cybersecurity professional with experience across **SOC governance and oversight, incident response, data security, vulnerability management, privileged access, security monitoring, risk management, and penetration testing**.
 
-My background is primarily in **SOC governance and oversight, data security, incident management, vulnerability management, privileged access, and risk management**. I created this repository to complement that experience by strengthening and documenting my practical skills in threat hunting, detection development, investigation, and log analysis.
+## Objective
 
-This repository also serves as a portfolio of my hands-on work, showing how I approach security problems, develop detection logic, investigate suspicious activity, and document findings.
+My goal is to continue building deeper hands-on technical skills that complement my experience in cybersecurity operations, particularly in **threat hunting, detection engineering, incident response, DFIR, and security automation**.
 
-## 📂 Repository Structure
+## Skills
 
-- `/detection-queries/` → Reusable KQL/SPL queries and detection logic
-- `/hunts/` → Write-ups of completed threat hunts and mini-challenges
-- `/investigations/` → Completed case reports with queries, screenshots, findings, and supporting evidence
+| Skill | Associated Project |
+|---|---|
+| Threat Hunting & Investigation | [Threat Hunts](./hunts/) |
+| KQL & SPL Detection Development | [Detection Queries](./detection-queries/) |
+| Security Incident Investigation | [Investigations](./investigations/) |
+| MITRE ATT&CK Mapping | [Threat Hunts](./hunts/) |
+| SIEM & Log Analysis | [Detection Queries](./detection-queries/) |
 
-## 📑 Detection Query Template
+## Tools
 
-Each detection entry includes:
+### SIEM
+<div>
+    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
+</div>
 
-- **Objective**: What the query is designed to identify
-- **Suspicious Indicators**: Behaviours or results that may require further investigation
-- **Query**: The KQL/SPL detection logic
-- **MITRE ATT&CK Mapping**: Relevant techniques or sub-techniques, where applicable
+### Endpoint
+<div>
+    <img src="https://img.shields.io/badge/-Microsoft_Defender_XDR-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+</div>
 
-## 🧩 Hunt Template
+### Network Security
+<div>
+    <img src="https://img.shields.io/badge/-FortiGate-EE3124?&style=for-the-badge&logo=fortinet&logoColor=white" />
+</div>
 
-Each threat hunt follows a consistent structure:
+### Other Security Areas
 
-- **Technique**: MITRE ATT&CK ID and technique name
-- **Summary**: How the technique works and how it may be used by attackers
-- **Detection Strategy**: Relevant log sources, telemetry, and suspicious indicators
-- **KQL/SPL**: Queries used during the hunt
-- **Triage & Investigation**: Steps taken to validate findings and determine whether escalation is required
-- **Mitigation & Remediation**: Recommended actions to reduce risk or respond to confirmed activity
+- Penetration Testing
+- Vulnerability Management
+- Data Security
 
-## 🧾 Investigations
+## Certifications
 
-My investigation reports may include:
+<div>
+    <img src="https://img.shields.io/badge/-CISSP-006699?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-CISM-005F86?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-GIAC_GSOM-000000?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-GIAC_GEVA-000000?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-CCDL2-000080?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-CREST-CC0000?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-eCPPT-1F8ACB?&style=for-the-badge&logoColor=white" />
+</div>
 
-- Feedback and lessons learned from the **MyDFIR SOC Community**
-- Investigation methodology and thought process
-- Supporting screenshots and evidence
-- KQL/SPL queries used during analysis
-- Findings and conclusions
-- MITRE ATT&CK mapping where relevant
-- Recommended remediation or follow-up actions
+## Projects
 
-This section allows me to document not only the final outcome of an investigation, but also how my approach evolves through practice, feedback, and continuous learning.
-
-## 🎯 Purpose
-
-This repository is designed to demonstrate and develop my practical capabilities across:
-
-- 💻 Detection development
-- 🔍 Threat hunting
-- 📝 SOC triage and investigation
-- 🔎 Incident analysis
-- 📊 SIEM and log analysis
-- 🗂️ MITRE ATT&CK mapping
-- 🤖 Security automation and AI-assisted analysis
-- 🧩 Any other security related topics
+- [Detection Queries](./detection-queries/)
+- [Threat Hunts](./hunts/)
+- [Investigations](./investigations/)
