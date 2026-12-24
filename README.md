@@ -18,10 +18,10 @@ My goal is to continue building deeper hands-on technical skills that complement
 
 ## Projects
 
+- <a href="https://github.com/0x0Ray/Investigations/blob/main/README.md)">Investigations</a>
 - <a href="https://github.com/3thr/Detection-Lab/blob/main)">Detection Lab</a>
 - [Detection Queries](./detection-queries/)
 - [Threat Hunts](./hunts/)
-- [Investigations](./investigations/)
 
 ## Technical Skills
 
